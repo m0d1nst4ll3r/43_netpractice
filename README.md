@@ -24,7 +24,7 @@ https://subnetipv4.com/
 
 And more (google "What is a subnet" "What is IPv4" "What is a router" etc...)
 
-No LLM use, google works great and is more economic.
+No LLM use
 
 ### Concepts
 
